@@ -1,0 +1,5 @@
+pages\BrowsePage.class
+utils\DriverFactory.class
+pages\HomePage.class
+pages\OptionsPage.class
+pages\SearchPage.class
